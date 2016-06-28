@@ -1,0 +1,19 @@
+We went live on schedule around noon on Monday.  No real problems.
+
+Re-sequenced the game numbers right before going live.  All the divisions still had a full set of soccerfest games so the first pool play game all had the same sequence number suffix.  Next year maybe have starting numbers for soccerfest, pool play and medal rounds.  Or maybe a fixed starting number for each day of the tournament.  Or maybe just go simple and use a straight sequence.  Do need to ensure not relying on the order of sequence numbers.  Guess we will find out if we ever need to add games back in.
+
+Adjusted the U16B soccerfest schedule after going live.  Used the pool team report to update which teams show up for which slots.  Used the game report to remove unneeded soccerfest games.  All worked well.
+
+Rick also fixed a region type for one team using the reg team report.
+
+Got a problem report about removing oneself from an assignment.  Somehow ended up with an Open slot with a regPersonId.  The slot updater did use two different update statements.  It was using a clone to decide if the slot needed updating.  Somehow it was deciding to update the state but not the person.  Still not sure how.
+
+Added code to force updates of all the information.  Also added a validator script to ensure problem would be detected if it did happen again.  Need to refactor the updater to not use a clone but will try to avoid doing so before the tournament.
+
+Started getting exceptions when showing results for one pool involved in cross pool play.  The code was messed up.  Only one team of a cross pool match we being retrieved.  Fixed it by always calculating the results for the entire division then filtering to a single pool.  Go back after the tournament and refactor.
+
+Have one mystery route still being tracked down. GET /schedule/teamhttp:...results/poolplay.
+
+One complaint so far about the U16B schedule matchups.
+
+Discovered that national was wanting to use iframes to expose the schedule to their site.  As implemented, it does not work one some browsers.  National never bothered to tell Rick or I about these plans.
