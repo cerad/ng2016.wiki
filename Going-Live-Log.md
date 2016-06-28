@@ -16,4 +16,5 @@ Have one mystery route still being tracked down. GET /schedule/teamhttp:...resul
 
 One complaint so far about the U16B schedule matchups.
 
-Discovered that national was wanting to use iframes to expose the schedule to their site.  As implemented, it does not work one some browsers.  National never bothered to tell Rick or I about these plans.
+Discovered that national was wanting to use iframes to expose the schedule to their site.  As implemented, it does not work one some browsers.  National never bothered to tell Rick or I about these plans.  Went and added the P3P header we had used for 2014.  Looks like they just linked to our site now so all is well.
+
