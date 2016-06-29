@@ -4,6 +4,12 @@ In most cases, I have been managing project data via yaml files.  Easy enough to
 
     Project
       projectId: unique but readable
+      status:
+      state:
+      federation: AYSO, USSF, NFHS etc
+      titleView:
+      rules:
+      service: Ties in calculators and such
 
     ProjectSlug
       projectId:
@@ -53,6 +59,13 @@ For a particular project we want to customize the views for venue and fields.  A
 
 Raises the question of how to manage physical resources.  Probably need a PhysicalBundle as well as another physical database.  More queries though it should not need to be accessed very often?  Comes back to how multiple projects sharing the same resources are organized.
 
+    ProjectDate - Discrete dates when applicable
+    ProjectContact - Administrator, assignor etc
+    ProjectAvailability: Template for controling availability
+    ProjectRole: Various thing people might do (referee, coach, volunteer etc
+    ProjectMisc: Track shirt size, traveling from, hotel needed, travel with etc
+    ProjectService: Controls which services are used for calculators and such
 
-   
+Lots and lots of entities.
+
 
