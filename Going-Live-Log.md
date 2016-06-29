@@ -18,3 +18,6 @@ One complaint so far about the U16B schedule matchups.
 
 Discovered that national was wanting to use iframes to expose the schedule to their site.  As implemented, it does not work one some browsers.  National never bothered to tell Rick or I about these plans.  Went and added the P3P header we had used for 2014.  Looks like they just linked to our site now so all is well.
 
+Had the game durations set wrong for soccerfest games which precluded referees signing up for back to back games.  On the other hand, it did provide a good test for the conflict checker.  Fixed by adjusting the durations.
+
+My schedule was sorting games by game number.  Fixed to sort by start time.  Added sort constants to the finder.
