@@ -21,3 +21,8 @@ Discovered that national was wanting to use iframes to expose the schedule to th
 Had the game durations set wrong for soccerfest games which precluded referees signing up for back to back games.  On the other hand, it did provide a good test for the conflict checker.  Fixed by adjusting the durations.
 
 My schedule was sorting games by game number.  Fixed to sort by start time.  Added sort constants to the finder.
+
+## Tuesday, July 5th - Soccerfest adjustments
+Added individual pool teams with more specific descriptions of who plays where.  Made a custom script for this.  Took about 3 hours of programming time.
+
+## Tuesday, July 5th - Add availability to referee summary
