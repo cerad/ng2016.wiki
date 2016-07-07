@@ -26,3 +26,15 @@ My schedule was sorting games by game number.  Fixed to sort by start time.  Add
 Added individual pool teams with more specific descriptions of who plays where.  Made a custom script for this.  Took about 3 hours of programming time.
 
 ## Tuesday, July 5th - Add availability to referee summary
+
+# Thursday
+
+Moved scoring table
+
+Need easier way to scan all games by number since number jump between pools.
+Need clearer way to type in number on game report form.  Better way to calculate next number when numbers are skipped.
+
+Suggest again that we print team information from zayso on game cards.
+
+Don't leave the screen if info has changed.
+ 
