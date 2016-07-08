@@ -37,4 +37,5 @@ Need clearer way to type in number on game report form.  Better way to calculate
 Suggest again that we print team information from zayso on game cards.
 
 Don't leave the screen if info has changed.
- 
+
+Neeed to be able to cancel a game and drop it from the standings but keep it in the database.
