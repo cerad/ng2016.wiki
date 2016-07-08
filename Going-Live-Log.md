@@ -38,4 +38,6 @@ Suggest again that we print team information from zayso on game cards.
 
 Don't leave the screen if info has changed.
 
-Neeed to be able to cancel a game and drop it from the standings but keep it in the database.
+Need to be able to cancel a game and drop it from the standings but keep it in the database.
+
+Be nice to hve a copier/scanner/printer.
