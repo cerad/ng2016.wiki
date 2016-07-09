@@ -40,4 +40,22 @@ Don't leave the screen if info has changed.
 
 Need to be able to cancel a game and drop it from the standings but keep it in the database.
 
-Be nice to hve a copier/scanner/printer.
+Be nice to have a copier/scanner/printer.
+
+## Saturday
+
+Nice to have some sort of alert system for red cards?  Ensure player does not play and review for violent conduct.
+
+Getting a status of pending after clearing a game.
+
+Be nice if we could log who updates scores.  Had a mystery entry (U16B-4,12:00pm)
+
+Add updates to TBD
+
+The more detail we can add to imports the better.
+
+Changed state from NM to TX for a team.  Worked as designed.
+
+Add colors to results status/state.
+
+
