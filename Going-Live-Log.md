@@ -75,3 +75,4 @@ Tony B suggestions
 2. Add observer notes
 3. Make it really easy to use on phones.
 
+Add division to medal round results.  Pool key team view.
