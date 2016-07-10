@@ -10,6 +10,12 @@ Got a problem report about removing oneself from an assignment.  Somehow ended u
 
 Added code to force updates of all the information.  Also added a validator script to ensure problem would be detected if it did happen again.  Need to refactor the updater to not use a clone but will try to avoid doing so before the tournament.
 
+## Sunday
+
+Need to add sort by quarter final. semi finale to registered team export.  This reduces moving teams to their next round to a simple copy paste.
+
+Tony B - Add a 'referee on site' status. Add simple assignor/assessor notes section.  
+
 Started getting exceptions when showing results for one pool involved in cross pool play.  The code was messed up.  Only one team of a cross pool match we being retrieved.  Fixed it by always calculating the results for the entire division then filtering to a single pool.  Go back after the tournament and refactor.
 
 Have one mystery route still being tracked down. GET /schedule/teamhttp:...results/poolplay.
