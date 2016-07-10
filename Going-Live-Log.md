@@ -58,4 +58,5 @@ Changed state from NM to TX for a team.  Worked as designed.
 
 Add colors to results status/state.
 
+Pending assignments show up as a game on My Schedule.
 
