@@ -66,3 +66,12 @@ Add colors to results status/state.
 
 Pending assignments show up as a game on My Schedule.
 
+## Sunday
+
+Had to do last minute tweaks to advance teams to finals.  Make sure we do a comlete test next time!
+
+Tony B suggestions
+1. Add referee on site
+2. Add observer notes
+3. Make it really easy to use on phones.
+
