@@ -29,16 +29,16 @@ Added individual pool teams with more specific descriptions of who plays where. 
 
 # Thursday
 
-Moved scoring table
+Moved scoring table.  Next time, determine the most quiet area and claim it first. I enjoyed being part of the action instead of being in a hotel room.
 
 Need easier way to scan all games by number since number jump between pools.
-Need clearer way to type in number on game report form.  Better way to calculate next number when numbers are skipped.
+Need clearer way to type in number on game report form.  Better way to calculate next number when numbers are skipped. Add Next/Previous buttons.
 
-Suggest again that we print team information from zayso on game cards.
+Suggest again that we print team information from zayso on game cards.  Perhaps using labels.
 
 Don't leave the screen if info has changed.
 
-Need to be able to cancel a game and drop it from the standings but keep it in the database.
+Need to be able to cancel a game and drop it from the standings but keep it in the database.  We had a number of games cancelled due to weather.  Used spreadsheets to delete the games.  Worked okay but perhaps a cleaner way.
 
 Be nice to have a copier/scanner/printer.
 
@@ -46,19 +46,21 @@ Be nice to have a copier/scanner/printer.
 
 Nice to have some sort of alert system for red cards?  Ensure player does not play and review for violent conduct.
 
-Getting a status of pending after clearing a game.
+Getting a status of pending after clearing a game score.
 
 Be nice if we could log who updates scores.  Had a mystery entry (U16B-4,12:00pm)
 
-Add updates to TBD
+Add updates to TBD.  Was able to do this with a pool team import but it did require some manual editing.
 
 The more detail we can add to imports the better.
 
-Changed state from NM to TX for a team.  Worked as designed.
+Changed state from NM to TX for a team.  Worked as designed.  Just e sure to update both the team name and the sars string.
 
 Add colors to results status/state.
 
-Pending assignments show up as a game on My Schedule.
+Pending assignments show up as a game on My Schedule.  Better filter needed.
+
+Just as an aside, might want an import strictly for soccerfest points.  Had some last minute soccerfest point changes and had to be careful not to overwrite the points when importing medal round information.
 
 ## Sunday
 
@@ -73,4 +75,13 @@ Tony B suggestions
 2. Add observer notes
 3. Make it really easy to use on phones.
 
-Add division to medal round results.  Pool key team view.
+Add division to medal round results.  Pool key team view.  Having the division makes it easier to review the results without having to look at the table title.
+
+Hardware
+1. Stapler
+2. Tape
+3. Rubber bands
+4. Three 8 foot tables.
+  * Initial data entry (computer)
+  * Verify data entry (computer)
+  * Game card storage and retrieval
