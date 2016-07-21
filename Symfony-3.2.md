@@ -19,4 +19,8 @@ Might need to shift to the doctrine schema tool? Bit of a pain.
 
 Simple insert and select works as expected.
 
+Got foreign keys with cascade working as desired for mysql.
+
+sqlite may or may not support foreign keys.  Not sure yet.  For now the tables are created but the behavior is not enforced.
+
 
