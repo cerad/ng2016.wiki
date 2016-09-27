@@ -24,7 +24,12 @@ Made a directory and a file but after existing an restating it went away.  I gue
 
 localhost worked as expected.
 
+    # Did not work, tried to run windows /bin/echo?
+    docker run ubuntu /bin/echo "Hello There"
+    docker run ubuntu ls -l bin/echo # Worked
+    docker run ubuntu bin/echo "Hello there" # Works without forward slash
 
-
+The forward slash works in power shell.  Go figure.  
+Using powershell does get rid of the color problem but need to use php bin/console
 
 
