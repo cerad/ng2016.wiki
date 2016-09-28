@@ -32,4 +32,14 @@ localhost worked as expected.
 The forward slash works in power shell.  Go figure.  
 Using powershell does get rid of the color problem but need to use php bin/console
 
+run an image, keep track of the id, exit then 
+    docker run -it ubuntu # latest at 16.04
+    docker start -i 1c39eb60dbb1
+to restart with your changed
+    apt-get update
+    apt-get install php # Currently at 7.0
+
+    docker commit 1c39eb60dbb1 cerad/php7:v2
+
+
 
